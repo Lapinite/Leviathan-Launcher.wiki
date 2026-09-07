@@ -2,7 +2,7 @@
 
 Welcome to the official **Leviathan Launcher Wiki**.
 
-Leviathan Launcher is a modern Minecraft launcher designed to provide players with a complete Minecraft management experience.
+Leviathan Launcher is a modern Minecraft launcher designed to provide a complete and customizable Minecraft experience.
 
 The launcher combines Minecraft account management, instance management, mod support, customization, store systems, and community features into one unified application.
 
@@ -12,20 +12,20 @@ The launcher combines Minecraft account management, instance management, mod sup
 
 New to Leviathan Launcher?
 
-Follow the setup process:
+Follow these steps:
 
 1. Download Leviathan Launcher
 2. Install the launcher
 3. Sign in with your Microsoft Minecraft account
-4. Configure your settings
+4. Configure your launcher settings
 5. Create or install a Minecraft instance
 6. Launch Minecraft
 
 Documentation:
 
-- Getting Started
-- Installation
-- Microsoft Account Setup
+- [Getting Started](Getting-Started)
+- [Installation](Installation)
+- [Microsoft Account Setup](Microsoft-Account-Setup)
 
 ---
 
@@ -33,7 +33,7 @@ Documentation:
 
 ## 🔐 Microsoft Account Authentication
 
-Leviathan Launcher provides secure Microsoft account support.
+Leviathan Launcher supports secure Microsoft account authentication.
 
 Features:
 
@@ -47,11 +47,11 @@ Features:
 
 ## 🎮 Minecraft Instance Management
 
-Manage multiple Minecraft environments independently.
+Manage multiple Minecraft environments separately.
 
-Instances support:
+Each instance can contain:
 
-- Minecraft versions
+- Minecraft version
 - Mods
 - Configurations
 - Resource packs
@@ -67,30 +67,30 @@ Examples:
 
 ---
 
-## 📦 Modpack & Mod Support
+## 📦 Mod Support
 
-Manage Minecraft modifications through launcher instances.
+Leviathan Launcher simplifies Minecraft mod management.
 
 Features:
 
 - Modpack support
-- Instance-based mods
-- Configuration management
-- Separate game environments
+- Instance-based mod management
+- Configuration separation
+- Custom Minecraft setups
 
 ---
 
 ## 🎨 Customization
 
-Customize your Leviathan experience.
+Customize your Leviathan Launcher experience.
 
 Features:
 
-- Launcher customization
+- Launcher appearance
+- User preferences
 - Profiles
 - Skins
 - Cosmetics
-- User preferences
 
 ---
 
@@ -98,7 +98,7 @@ Features:
 
 The Leviathan Store provides access to digital content and launcher features.
 
-Store features:
+Features:
 
 - Leviathan Coins
 - Cosmetics
@@ -112,7 +112,7 @@ Store features:
 
 ## Home
 
-The Home section provides your launcher dashboard.
+The Home section provides a central launcher dashboard.
 
 Includes:
 
@@ -126,7 +126,7 @@ Includes:
 
 ## Play
 
-The Play section allows you to launch Minecraft.
+The Play section is used to launch Minecraft.
 
 Features:
 
@@ -169,7 +169,7 @@ Browse Leviathan content.
 
 Features:
 
-- Digital items
+- Digital products
 - Cosmetics
 - Rewards
 - Purchases
@@ -184,30 +184,36 @@ Settings include:
 
 - Launcher preferences
 - Appearance
-- Downloads
+- Download settings
 - Game settings
-- Updates
+- Update settings
 - Privacy options
 
 ---
 
 # 🛡 Security
 
-Leviathan Launcher focuses on creating a secure and trusted Minecraft experience.
+Leviathan Launcher focuses on providing a safe and trusted experience.
 
 Security systems include:
 
 - Secure authentication
 - Account protection
 - Safe updates
-- Launcher integrity checks
+- Launcher integrity protection
 - Anti-cheat related systems
+
+Future protection systems may include:
+
+- Client integrity checks
+- Cheat detection systems
+- Protection against unauthorized modifications
 
 ---
 
 # 🛠 Troubleshooting
 
-When reporting issues, include:
+When reporting an issue, include:
 
 - Launcher version
 - Operating system
@@ -216,6 +222,39 @@ When reporting issues, include:
 - Error messages
 - Logs
 - Steps to reproduce
+
+Common problems:
+
+## Launcher Does Not Start
+
+Try:
+
+- Restarting your computer
+- Checking for updates
+- Reinstalling the launcher
+- Checking logs
+
+---
+
+## Microsoft Login Problems
+
+Check:
+
+- Internet connection
+- Microsoft account status
+- Minecraft ownership
+- System date and time
+
+---
+
+## Minecraft Launch Problems
+
+Check:
+
+- Instance configuration
+- Installed mods
+- Available memory
+- Launcher logs
 
 ---
 
@@ -226,6 +265,15 @@ Leviathan Launcher development is hosted on GitHub.
 Repository:
 
 https://github.com/Lapinite/Leviathan-Launcher
+
+Development areas include:
+
+- Launcher systems
+- Authentication
+- User interface
+- Instance management
+- Integrations
+- Store systems
 
 ---
 
@@ -245,7 +293,7 @@ https://www.youtube.com/@LeviathanClient
 
 ## TikTok
 
-Short videos, updates, and community content:
+Short videos and community content:
 
 https://www.tiktok.com/@leviathanclient
 
@@ -295,7 +343,7 @@ Leviathan Launcher documentation includes:
 
 # 📜 Legal
 
-Leviathan Launcher legal information is provided through official project resources.
+Official legal documents are available through Leviathan Launcher official resources.
 
 ---
 
