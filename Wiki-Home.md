@@ -4,34 +4,36 @@ Welcome to the official **Leviathan Launcher Wiki**.
 
 Leviathan Launcher is a modern Minecraft launcher designed to provide players with a complete Minecraft management experience.
 
-The launcher combines Minecraft account management, instance management, mod support, customization, store features, and community integrations into one unified application.
+The launcher combines Minecraft account management, instance management, mod support, customization, store systems, and community features into one unified application.
 
 ---
 
 # 🚀 Getting Started
 
-New users can begin by following the setup process:
+New to Leviathan Launcher?
+
+Follow the setup process:
 
 1. Download Leviathan Launcher
 2. Install the launcher
-3. Sign in using a Microsoft Minecraft account
-4. Configure your launcher settings
+3. Sign in with your Microsoft Minecraft account
+4. Configure your settings
 5. Create or install a Minecraft instance
-6. Start playing
+6. Launch Minecraft
 
 Documentation:
 
-- [Getting Started](Getting-Started)
-- [Installation](Installation)
-- [Microsoft Account Setup](Microsoft-Account-Setup)
+- Getting Started
+- Installation
+- Microsoft Account Setup
 
 ---
 
-# ✨ Leviathan Launcher Features
+# ✨ Features
 
 ## 🔐 Microsoft Account Authentication
 
-Leviathan Launcher supports secure Microsoft account authentication.
+Leviathan Launcher provides secure Microsoft account support.
 
 Features:
 
@@ -39,17 +41,17 @@ Features:
 - Multiple account support
 - Account switching
 - Minecraft profile management
-- Secure authentication handling
+- Secure authentication flow
 
 ---
 
 ## 🎮 Minecraft Instance Management
 
-Instances allow users to create separate Minecraft environments.
+Manage multiple Minecraft environments independently.
 
-Each instance can contain:
+Instances support:
 
-- Minecraft version
+- Minecraft versions
 - Mods
 - Configurations
 - Resource packs
@@ -65,16 +67,16 @@ Examples:
 
 ---
 
-## 📦 Modpack Support
+## 📦 Modpack & Mod Support
 
-Leviathan Launcher is designed to simplify modded Minecraft.
+Manage Minecraft modifications through launcher instances.
 
 Features:
 
-- Modpack installation
-- Instance-based mod management
-- Configuration separation
-- Custom Minecraft setups
+- Modpack support
+- Instance-based mods
+- Configuration management
+- Separate game environments
 
 ---
 
@@ -82,9 +84,9 @@ Features:
 
 Customize your Leviathan experience.
 
-Customization includes:
+Features:
 
-- Launcher appearance
+- Launcher customization
 - Profiles
 - Skins
 - Cosmetics
@@ -96,7 +98,7 @@ Customization includes:
 
 The Leviathan Store provides access to digital content and launcher features.
 
-Store systems include:
+Store features:
 
 - Leviathan Coins
 - Cosmetics
@@ -110,21 +112,21 @@ Store systems include:
 
 ## Home
 
-The Home section provides a central dashboard.
+The Home section provides your launcher dashboard.
 
 Includes:
 
 - News
 - Announcements
 - Updates
-- Community information
+- Featured content
 - Quick actions
 
 ---
 
 ## Play
 
-The Play section allows users to launch Minecraft.
+The Play section allows you to launch Minecraft.
 
 Features:
 
@@ -137,14 +139,14 @@ Features:
 
 ## Instances
 
-Manage Minecraft installations.
+Manage all Minecraft installations.
 
 Features:
 
 - Create instances
 - Edit instances
 - Manage files
-- Install mods
+- Install content
 - View logs
 
 ---
@@ -167,10 +169,10 @@ Browse Leviathan content.
 
 Features:
 
-- Digital products
+- Digital items
 - Cosmetics
 - Rewards
-- Account purchases
+- Purchases
 
 ---
 
@@ -185,68 +187,35 @@ Settings include:
 - Downloads
 - Game settings
 - Updates
-- Privacy settings
+- Privacy options
 
 ---
 
-# 🛡 Security & Protection
+# 🛡 Security
 
-Leviathan Launcher focuses on providing a secure and trusted experience.
+Leviathan Launcher focuses on creating a secure and trusted Minecraft experience.
 
-Planned and supported security areas include:
+Security systems include:
 
 - Secure authentication
 - Account protection
-- Safe update delivery
+- Safe updates
 - Launcher integrity checks
-- Anti-cheat integration support
+- Anti-cheat related systems
 
 ---
 
 # 🛠 Troubleshooting
 
-If you encounter an issue, include:
+When reporting issues, include:
 
 - Launcher version
 - Operating system
 - Minecraft version
 - Instance information
 - Error messages
-- Log files
-- Steps to reproduce
-
-Common troubleshooting:
-
-## Launcher Does Not Start
-
-Try:
-
-- Restarting your computer
-- Checking for updates
-- Running the launcher again
-- Reinstalling the launcher if required
-
----
-
-## Microsoft Login Problems
-
-Check:
-
-- Internet connection
-- Microsoft account status
-- Minecraft ownership
-- System date and time
-
----
-
-## Minecraft Launch Problems
-
-Check:
-
-- Instance configuration
-- Installed mods
-- Available memory
 - Logs
+- Steps to reproduce
 
 ---
 
@@ -258,29 +227,39 @@ Repository:
 
 https://github.com/Lapinite/Leviathan-Launcher
 
-Development areas include:
-
-- Launcher development
-- Authentication systems
-- Instance management
-- UI systems
-- Integrations
-
 ---
 
 # 🌐 Official Links
 
 ## GitHub
 
-Source code, development, and issues:
+Source code, development, and project updates:
 
 https://github.com/Lapinite/Leviathan-Launcher
+
+## YouTube
+
+Videos, announcements, and development updates:
+
+https://www.youtube.com/@LeviathanClient
+
+## TikTok
+
+Short videos, updates, and community content:
+
+https://www.tiktok.com/@leviathanclient
 
 ## Twitch
 
 Live streams and community content:
 
 https://www.twitch.tv/leviathanclient
+
+## Instagram
+
+News, visuals, and community posts:
+
+https://www.instagram.com/leviathanclient
 
 ## X
 
@@ -298,7 +277,7 @@ https://bsky.app/profile/leviathanclient.bsky.social
 
 # 📚 Documentation
 
-Available documentation:
+Leviathan Launcher documentation includes:
 
 - Getting Started
 - Installation
@@ -316,7 +295,7 @@ Available documentation:
 
 # 📜 Legal
 
-Leviathan Launcher legal documents and policies are maintained through the official project resources.
+Leviathan Launcher legal information is provided through official project resources.
 
 ---
 
