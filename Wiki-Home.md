@@ -1,10 +1,10 @@
 # Leviathan Launcher Wiki
 
-Welcome to the official documentation for **Leviathan Launcher**.
+Welcome to the official **Leviathan Launcher documentation**.
 
-Leviathan Launcher is a modern Minecraft launcher focused on providing a clean, powerful, and customizable experience for players. It combines Minecraft account management, instance handling, modpack support, launcher customization, and community features into one unified application.
+Leviathan Launcher is a modern Minecraft launcher designed to provide a powerful, customizable, and easy-to-use experience for Minecraft players.
 
-Whether you are playing vanilla Minecraft, managing modded instances, or joining custom Minecraft experiences, Leviathan Launcher is designed to make the entire process simple.
+The launcher focuses on simplifying Minecraft management by combining account handling, game instances, mod support, customization, and community features into one application.
 
 ---
 
@@ -14,84 +14,82 @@ New to Leviathan Launcher?
 
 Start here:
 
-- [Installation](Installation)
-- [Getting Started](Getting-Started)
-- [Microsoft Account Setup](Microsoft-Account-Setup)
+- Installation Guide
+- Getting Started
+- Microsoft Account Setup
 
-The basic setup process:
+Basic setup:
 
 1. Download Leviathan Launcher
 2. Install the launcher
 3. Sign in with your Microsoft account
-4. Select or create a Minecraft instance
+4. Select or create an instance
 5. Configure your settings
-6. Press Play
+6. Launch Minecraft
 
 ---
 
 # ✨ Features
 
-## 🔐 Microsoft Account Authentication
+## 🔐 Microsoft Account Support
 
-Leviathan Launcher supports secure Microsoft account authentication.
+Leviathan Launcher provides Microsoft authentication support.
 
-Features include:
+Features:
 
-- Microsoft login
+- Secure Microsoft login
 - Multiple account support
 - Account switching
 - Minecraft profile management
-- Secure authentication flow
 
 ---
 
 ## 🎮 Minecraft Instance Management
 
-Instances allow players to keep separate Minecraft setups organized.
+Manage multiple Minecraft environments separately.
 
-Each instance can have its own:
+Instances can contain:
 
-- Minecraft version
+- Minecraft versions
 - Mods
 - Configurations
 - Resource packs
 - Worlds
-- Game settings
-- Launcher options
+- Custom settings
 
 Examples:
 
 - Vanilla Minecraft
-- Modded survival
-- Development/testing environments
-- Community modpacks
+- Modded Minecraft
+- Testing environments
+- Community setups
 
 ---
 
-## 📦 Modpack Support
+## 📦 Mod Support
 
-Leviathan Launcher makes managing modded Minecraft easier.
+Leviathan Launcher supports modded Minecraft workflows.
 
-Supported workflows include:
+Features:
 
-- Installing modpacks
-- Managing mods
-- Keeping configurations separated
-- Managing different Minecraft environments
+- Modpack management
+- Instance-specific modifications
+- Configuration management
+- Separate environments
 
 ---
 
 ## 🎨 Customization
 
-Customize your Leviathan Launcher experience.
+Personalize your Leviathan Launcher experience.
 
-Features include:
+Supported customization:
 
-- Custom launcher interface
-- Player skins
-- Cosmetic systems
+- Launcher appearance
 - User preferences
-- Personal settings
+- Skins
+- Cosmetics
+- Profile settings
 
 ---
 
@@ -99,13 +97,13 @@ Features include:
 
 The Leviathan Store provides access to launcher content and digital features.
 
-Store features include:
+Features include:
 
-- Cosmetics
 - Leviathan Coins
+- Cosmetics
 - Gift cards
-- Digital rewards
-- Limited-time content
+- Digital products
+- Exclusive content
 
 ---
 
@@ -113,181 +111,151 @@ Store features include:
 
 ## Home
 
-The Home section provides a central dashboard for:
+The Home section provides your launcher dashboard.
+
+Includes:
 
 - News
 - Announcements
 - Featured content
 - Quick access options
-- Community information
 
 ---
 
 ## Play
 
-The Play section is where you launch Minecraft.
+The Play section allows you to launch Minecraft.
 
 Features:
 
-- Select Minecraft instances
-- Start Minecraft
-- View installation status
-- Manage active profiles
+- Instance selection
+- Launch controls
+- Game status
+- Installation information
 
 ---
 
 ## Instances
 
-The Instances section manages all Minecraft installations.
+Manage your Minecraft installations.
 
-Players can:
+Features:
 
 - Create instances
-- Configure instances
-- Add mods
+- Edit instances
 - Manage files
+- Install content
 - View logs
-- Separate different Minecraft setups
 
 ---
 
 ## Accounts
 
-The Account section manages Minecraft accounts.
+Manage your Minecraft accounts.
 
 Features:
 
-- Sign in with Microsoft
-- Switch accounts
-- Manage profiles
-- Configure account settings
+- Microsoft authentication
+- Account switching
+- Profile management
 
 ---
 
 ## Store
 
-The Store section provides access to Leviathan products and content.
+Browse available Leviathan content.
 
 Features:
 
-- Browse available items
-- Purchase digital content
-- Manage owned items
+- Digital items
+- Cosmetics
+- Rewards
+- Account purchases
 
 ---
 
 ## Settings
 
-The Settings section allows players to configure Leviathan Launcher.
+Configure Leviathan Launcher.
 
 Settings include:
 
 - Launcher preferences
-- Appearance options
-- Download settings
+- Appearance
+- Downloads
 - Game settings
-- Update options
-- Privacy settings
+- Updates
+- Privacy options
 
 ---
 
 # 🛠 Troubleshooting
 
-If you encounter problems, check the troubleshooting documentation.
-
-Common solutions:
-
-## Launcher Does Not Start
-
-Try:
-
-- Restarting your computer
-- Checking for launcher updates
-- Running the launcher again
-- Reinstalling if necessary
-
----
-
-## Microsoft Login Issues
-
-Check:
-
-- Internet connection
-- Microsoft account status
-- Minecraft ownership
-- System date and time
-
----
-
-## Minecraft Launch Problems
-
-When reporting an issue, include:
+When reporting issues, include:
 
 - Launcher version
+- Operating system
 - Minecraft version
 - Instance information
 - Error messages
 - Logs
-- Steps to reproduce the issue
+- Steps to reproduce
 
 ---
 
 # 📚 Documentation
 
-More Leviathan Launcher documentation:
+Available documentation:
 
-- [Installation](Installation)
-- [Getting Started](Getting-Started)
-- [Launcher Overview](Leviathan-Launcher)
-- [Instances](Instances)
-- [Mods](Mods)
-- [Store](Store)
-- [Troubleshooting](Troubleshooting)
-- [FAQ](FAQ)
-- [Developer Documentation](Developer-Documentation)
+- Getting Started
+- Installation
+- Microsoft Account Setup
+- Launcher Features
+- Instance Management
+- Mod Support
+- Store
+- Troubleshooting
+- FAQ
+- Developer Documentation
 
 ---
 
 # 👨‍💻 Development
 
-Leviathan Launcher is developed on GitHub.
+Leviathan Launcher development is hosted on GitHub.
 
 Repository:
 
 https://github.com/Lapinite/Leviathan-Launcher
 
-Development documentation covers:
-
-- Building from source
-- Project structure
-- Contributions
-- Technical information
-
 ---
 
 # 🌐 Community
 
-Follow Leviathan Launcher:
+Official Leviathan Launcher profiles:
 
 GitHub:
 https://github.com/Lapinite/Leviathan-Launcher
 
-Social platforms and community links are available through the official Leviathan Launcher profiles.
+Twitch:
+https://www.twitch.tv/leviathanclient
+
+X:
+https://x.com/leviathanrealm
+
+Bluesky:
+https://bsky.app/profile/leviathanclient.bsky.social
 
 ---
 
 # 📜 Legal
 
-Legal documentation:
-
-- Privacy Policy
-- Terms of Service
-- License information
+Legal documents and policies are available through the official Leviathan Launcher project resources.
 
 ---
 
 # About Leviathan Launcher
 
-Leviathan Launcher is built to provide Minecraft players with a better launcher experience through simplicity, customization, and powerful management tools.
+Leviathan Launcher aims to provide a complete Minecraft launcher ecosystem with a focus on usability, customization, performance, and community features.
 
-The goal is to create a complete platform where players can easily manage Minecraft, modpacks, accounts, and community experiences from one application.
+The goal is to create a launcher where players can manage Minecraft, accounts, instances, mods, cosmetics, and additional features from one unified platform.
